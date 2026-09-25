@@ -1,4 +1,4 @@
-# Toc 0.9.1
+# Toc 1.0.1
 
 Innehållsförteckning. Utvecklad av Anna Svensson.
 
