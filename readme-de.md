@@ -1,6 +1,6 @@
 # Toc 1.0.1
 
-Inhaltsverzeichnis anzeigen. Entwickelt von Anna Svensson.
+Inhaltsverzeichnis anzeigen. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 

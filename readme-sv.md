@@ -1,6 +1,6 @@
 # Toc 1.0.1
 
-Innehållsförteckning. Utvecklad av Anna Svensson.
+Innehållsförteckning. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 

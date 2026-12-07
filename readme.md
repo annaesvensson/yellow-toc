@@ -1,6 +1,6 @@
 # Toc 1.0.1
 
-Table of contents. Developed by Anna Svensson.
+Table of contents. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
