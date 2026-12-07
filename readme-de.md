@@ -59,5 +59,3 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 
 `TocHeadingNumber` = Überschriften mit Nummer anzeigen, 1 oder 0  
 `TocHeadingLevels` = Überschriftenebenen die angezeigt werden sollen, 1 bis 5  
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

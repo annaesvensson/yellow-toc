@@ -59,5 +59,3 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 
 `TocHeadingNumber` = visa rubriker med nummer, 1 eller 0  
 `TocHeadingLevels` = rubriknivåer som ska visas, 1 till 5  
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).

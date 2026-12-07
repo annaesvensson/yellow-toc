@@ -60,5 +60,3 @@ The following settings can be configured in file `system/extensions/yellow-syste
 
 `TocHeadingNumber` = show headings with number, 1 or 0  
 `TocHeadingLevels` = heading levels to be displayed, 1 to 5  
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).
